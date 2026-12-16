@@ -1,6 +1,6 @@
 cask "cadcraft-studio" do
-  version "0.14.2"
-  sha256 "a31a7468534255e11e846340bc361852fa4e4ce7910c5cddff5b2193ceac41dd"
+  version "0.15.0"
+  sha256 "c387ca0e43c6cea69f2ff278e78092272953b8b8b2f8739e68900b2a265386ec"
 
   url "https://cdn.getcadcraft.com/downloads/#{version}/CadCraft-Studio-#{version}.dmg"
   name "CadCraft Studio"
